@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "CarteEtudiante"
-include(":app")
+include(":App")
