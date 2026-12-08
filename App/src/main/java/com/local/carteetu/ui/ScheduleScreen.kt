@@ -90,6 +90,7 @@ fun ScheduleScreen(repository: LocalRepository) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ScheduleDialog(initial: CoursSeance?, onDismiss: () -> Unit, onSave: (CoursSeance) -> Unit) {
     var jour by remember { mutableStateOf(initial?.jour ?: JOURS.first()) }
